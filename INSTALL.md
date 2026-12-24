@@ -8,10 +8,18 @@ Works on **vRP / vRPeX / Creative (network & v5)**, **ESX**, **QBCore** and **st
 ## 1. Dependencies
 
 - `ox_lib`
-- `oxmysql` (only needed if `Config.SaveMode = "database"`)
+- `oxmysql`
 - your framework (`vrp` / `es_extended` / `qb-core`) — none for standalone
 
 Start them **before** `rgarage_tunerchip` in `server.cfg`.
+
+The server also needs **OneSync** enabled and **GTA game build 1604 or newer**:
+
+```cfg
+set sv_enforceGameBuild 1604
+```
+
+A newer build than this one is fine: keep yours.
 
 ## 2. Persistence mode — `config.lua`
 

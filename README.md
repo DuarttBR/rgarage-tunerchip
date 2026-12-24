@@ -42,8 +42,10 @@ A tuning chip for the car's ECU. Newcomers use the basic mode, tuners open the a
 
 ## Requirements
 
-- `ox_lib`
-- `oxmysql` (database mode)
+- [`ox_lib`](https://github.com/overextended/ox_lib)
+- [`oxmysql`](https://github.com/overextended/oxmysql)
+- **OneSync** enabled on the server
+- **GTA game build 1604 or newer** (`sv_enforceGameBuild`)
 - Your framework, if any
 
 ## Frameworks
